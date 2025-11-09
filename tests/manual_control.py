@@ -88,11 +88,12 @@ try:
                 robot.move_backward(80)
                 print("↓ Backward")
 
-        elif key in ['a', '\x1b[D']:
+        elif key in ['d', '\x1b[C']:
             robot.turn_left(70)
             print("← Left")
+        
 
-        elif key in ['d', '\x1b[C']:
+        elif key in ['a', '\x1b[D']:
             robot.turn_right(70)
             print("→ Right")
 
